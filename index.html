@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWE - Sierra World of Experience | Rural Development NGO</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <img src="assets/LOGO.jpeg" alt="SWE Logo" class="logo">
+                <span class="org-name">SWE</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#about">ABOUT US</a></li>
+                <li><a href="#mission-vision">MISSION & VISION</a></li>
+                <li><a href="#approach">OUR APPROACH</a></li>
+                <li><a href="#values">VALUES</a></li>
+                <li><a href="#programs">PROGRAMS</a></li>
+                <li><a href="#impact">OUR IMPACT</a></li>
+                <li><a href="news.html">NEWS</a></li>
+                <li><a href="#partnerships">PARTNERSHIPS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                <li><a href="#contact" class="cta-btn">GET IN TOUCH</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Background -->
+    <section id="home" class="hero">
+        <div class="hero-slider" id="heroSlider">
+            <div class="slide slide-1" style="background-image: url('assets/0b313fe9-8bf0-4067-81df-ecb039f2e9a2.jpeg');"></div>
+            <div class="slide slide-2" style="background-image: url('assets/Empowering Women Farmers.jpeg');"></div>
+            <div class="slide slide-3" style="background-image: url('assets/IMG_9493.jpeg');"></div>
+            <div class="slide slide-4" style="background-image: url('assets/d5f7e75c-d05f-4958-90c8-1ad43bcc0721.jpeg');"></div>
+            <div class="slide slide-5" style="background-image: url('assets/ed457592-7253-4273-afcc-660f6dcef118.jpeg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-headline">
+                <h1 class="hero-main-title">SIERRA WORLD OF EXPERIENCE (SWE)</h1>
+                <p class="hero-tagline">Transforming Rural Communities Through Innovation, Inclusion, and Sustainable Development</p>
+            </div>
+            <div class="hero-initiatives-display">
+                <div class="hero-initiative-item">
+                    <div class="hero-initiative-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="hero-initiative-text">
+                        <h3>Integrated Climate-Smart Agriculture & Rural Livelihood Resilience Initiative (ICSA-RLRI)</h3>
+                        <p>Aligned with Rural Smartland Planning Initiative's Framework</p>
+                    </div>
+                </div>
+                <div class="hero-initiative-item">
+                    <div class="hero-initiative-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="hero-initiative-text">
+                        <h3>Psychological Strength & Community Resilience Program</h3>
+                        <p>Aligned with Rural Smartland Planning Initiative's Framework</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#about" class="btn btn-primary">Discover Our Impact</a>
+                <a href="#contact" class="btn btn-secondary">Partner With Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+<!-- Key Performance Indicators Section -->
+    <section id="impact" class="kpi-section">
+        <div class="container">
+            <h2 class="section-title">OUR IMPACT & REACH</h2>
+            
+            <div class="impact-content">
+                <div class="impact-text">
+                    <p class="impact-intro">SWE is committed to delivering measurable, scalable impact across rural communities:</p>
+                    
+                    <ul class="impact-list">
+                        <li>5,000+ youth and women empowered with entrepreneurial and livelihood skills.</li>
+                        <li>50+ sustainable enterprises launched, focused on green and innovative solutions.</li>
+                        <li>5+ rural smart development hubs established across multi-district regions.</li>
+                        <li>Strategic partnerships with private sector actors, governments, NGOs, INGOs, and financial institutions.</li>
+                        <li>Operational footprint: Sierra Leone, West Africa, and expanding globally.</li>
+                    </ul>
+
+                    <div class="impact-note">
+                        <p><em>(Focused on reaching the most underserved and high-potential rural populations)</em></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bars Section -->
+            <div class="progress-section">
+                <h3 class="progress-title">Program Distribution</h3>
+                <div class="progress-container">
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Education & Capacity Building</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;" data-target="35"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Agricultural Development & Innovation</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;" data-target="28"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Healthcare & Wellness Programs</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;" data-target="22"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="progress-label">Infrastructure & Environmental Sustainability</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;" data-target="15"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">About Sierra World of Experience (SWE)</h2>
+                    <p class="about-text">
+                        Sierra World of Experience (SWE) is a purpose-driven organization advancing sustainable, data-informed solutions that empower underserved communities across Sierra Leone, West Africa, and beyond.
+                    </p>
+                    <p class="about-text">
+                        We work at the intersection of innovation, community engagement, and long-term development, enabling rural populations—especially youth and women—to build resilient livelihoods, access essential services, and drive their own growth.
+                    </p>
+                    <p class="about-text">
+                        With a commitment to inclusive, evidence-based solutions, we partner with communities to co-create programs that address interconnected challenges of poverty, food insecurity, youth unemployment, and environmental degradation. Our integrated development model ensures that interventions complement and reinforce one another, creating holistic and lasting community transformation.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Community-Centered & Participatory Approach</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Evidence-Based & Data-Driven Solutions</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Long-Term & Sustainable Impact Focus</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Transparent & Accountable Operations</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Environmental & Social Responsibility</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Inclusive & Equitable Development</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/Empowering Women Farmers.jpeg" alt="Community Impact" class="main-image">
+                    <div class="image-badge">Making a Difference</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why SWE Section -->
+    <section id="why-swe" class="why-swe-section">
+        <div class="container">
+            <div class="why-swe-container">
+<h3 class="why-swe-title">Why SWE</h3>
+                
+                <div class="why-swe-content">
+                    <p class="why-swe-intro">SWE stands out through:</p>
+                    
+                    <ul class="why-swe-list">
+                        <li>A multi-sector, integrated development model.</li>
+                        <li>Strong emphasis on data, accountability, and measurable results.</li>
+                        <li>Deep commitment to community ownership and sustainability.</li>
+                        <li>A scalable approach designed for regional and global replication.</li>
+                    </ul>
+
+                    <div class="why-swe-tagline">
+                        <p><em>We don't just implement projects—we build ecosystems for long-term impact.</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision and Mission Section -->
+    <section id="mission-vision" class="vision-section">
+        <div class="container">
+            <h2 class="section-title">Mission & Vision</h2>
+            <p class="section-subtitle">Our commitment to transforming rural communities</p>
+            
+            <div class="vision-mission-grid">
+                <div class="vm-card mission-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>
+                        To design and implement community-centered, evidence-based programs that strengthen livelihoods, improve wellbeing, and foster long-term economic and environmental resilience.
+                    </p>
+                </div>
+
+                <div class="vm-card vision-card">
+                    <div class="vm-icon">
+                        <i class="fas fa-telescope"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>
+                        A world where every rural community is empowered, self-sustaining, and equitably connected to opportunities for growth, innovation, and prosperity.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR APPROACH SECTION -->
+    <section id="approach" class="approach-section">
+        <div class="container">
+            <h2 class="section-title">Our Approach</h2>
+            <p class="section-subtitle">How we deliver sustainable impact in rural communities</p>
+
+            <div class="approach-grid">
+                <div class="approach-card">
+                    <div class="approach-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Community-Centered Engagement</h3>
+                    <p>Co-creating solutions with local stakeholders to ensure relevance, ownership, and sustainability.</p>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Evidence-Based, Data-Driven Action</h3>
+                    <p>Leveraging research, insights, and measurable indicators to guide decisions and optimize outcomes.</p>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainability & Responsibility</h3>
+                    <p>Integrating environmentally and socially responsible practices into every intervention.</p>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Transparency & Accountability</h3>
+                    <p>Maintaining open systems, measurable targets, and responsible resource management.</p>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3>Long-Term Impact Focus</h3>
+                    <p>Designing scalable solutions that extend beyond short-term interventions.</p>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Inclusive & Equitable Development</h3>
+                    <p>Prioritizing access and participation for marginalized and underserved populations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <!-- Core Values -->
+            <section id="values" class="values-section">
+                <h2 class="section-title">Our Core Values</h2>
+                <p class="section-subtitle">Principles that guide everything we do</p>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Community Ownership</h4>
+                        <p>Communities are central to all decisions and outcomes</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Innovation & Pragmatism</h4>
+                        <p>Creative, practical solutions tailored to local contexts</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>Sustainability</h4>
+                        <p>Environmental and social responsibility commitment</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h4>Empowerment</h4>
+                        <p>Community ownership and self-determination focus</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h4>Equity</h4>
+                        <p>Fair and inclusive development for all segments</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-sync"></i>
+                        </div>
+                        <h4>Accountability</h4>
+                        <p>Transparent, measurable, and responsible practices</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- Program Areas Section -->
+    <section id="programs" class="programs-section">
+        <div class="container">
+            <h2 class="section-title">Our Program Areas</h2>
+            <p class="section-subtitle">Comprehensive development solutions across key sectors</p>
+
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-image" style="background-image: url('assets/EDUCATION.jpeg');"></div>
+                    <div class="program-content">
+                        <div class="program-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education & Capacity Development</h3>
+                        <p>Quality education programs, vocational skills training, and professional development to unlock human potential and create economic opportunities.</p>
+                        <a href="#contact" class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+<div class="program-card">
+                    <div class="program-image" style="background-image: url('assets/AGRICULTURE.jpeg');"></div>
+                    <div class="program-content">
+                        <div class="program-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Agricultural Innovation & Food Security</h3>
+                        <p>Modern farming techniques, sustainable practices, value-chain development, and market linkages to increase productivity and farmer incomes.</p>
+                        <a href="#contact" class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image" style="background-image: url('assets/95fdfabc-0b71-4772-a0d5-ce4e4f2685d1.jpeg');"></div>
+                    <div class="program-content">
+                        <div class="program-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Health & Wellness Initiatives</h3>
+                        <p>Preventive healthcare, maternal and child health, water and sanitation, nutrition, and health worker training ensuring healthy communities.</p>
+                        <a href="#contact" class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image" style="background-image: url('assets/d5f7e75c-d05f-4958-90c8-1ad43bcc0721.jpeg');"></div>
+                    <div class="program-content">
+                        <div class="program-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Infrastructure & Sustainability</h3>
+                        <p>Rural infrastructure, renewable energy, water systems, sustainable livelihoods, and environmental conservation creating resilient communities.</p>
+                        <a href="#contact" class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image" style="background-image: url('assets/ed457592-7253-4273-afcc-660f6dcef118.jpeg');"></div>
+                    <div class="program-content">
+                        <div class="program-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Economic Development & Livelihoods</h3>
+                        <p>Microfinance, enterprise development, business skills training, and value creation empowering entrepreneurs and building sustainable livelihoods.</p>
+                        <a href="#contact" class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image" style="background-image: url('assets/Community Governance & Empowerment.jpeg');"></div>
+                    <div class="program-content">
+                        <div class="program-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h3>Community Governance & Empowerment</h3>
+                        <p>Strengthening local institutions, promoting civic participation, women empowerment, and building responsive governance systems.</p>
+                        <a href="#contact" class="learn-more">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stories Section -->
+    <section id="impact" class="stories-section">
+        <div class="container">
+            <h2 class="section-title">Success Stories & Real Impact</h2>
+            <p class="section-subtitle">Real transformations, real lives changed</p>
+
+<div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-image" style="background-image: url('assets/Empowering Women Farmers.jpeg');"></div>
+                    <div class="story-content">
+                        <h3>Empowering Women Farmers</h3>
+                        <p>Through our agricultural innovation programs, women farmers have gained economic independence and leadership roles in their communities, building sustainable livelihoods.</p>
+                    </div>
+                </div>
+
+<div class="story-card">
+                    <div class="story-image" style="background-image: url('assets/SCHOOL.jpeg');"></div>
+                    <div class="story-content">
+                        <h3>School Infrastructure Transformation</h3>
+                        <p>We construct and equip schools in underserved areas, providing access to quality education with teacher training and digital literacy programs for rural communities.</p>
+                    </div>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-image" style="background-image: url('assets/8b612202-90f5-4cc9-8c9b-dd7586c0c114.jpeg');"></div>
+                    <div class="story-content">
+                        <h3>Sustainable Water & Sanitation</h3>
+                        <p>Our water projects provide clean water access to rural communities, improving health outcomes and reducing waterborne diseases significantly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnerships Section -->
+    <section id="partnerships" class="sponsor-section">
+        <div class="container">
+            <h2 class="section-title">Partnership Opportunities</h2>
+            <p class="section-subtitle">Growing together to amplify impact</p>
+
+            <div class="sponsor-content">
+                <div class="sponsor-text">
+                    <h3>Join Our Partnership Network</h3>
+                    <p>
+                        We invite organizations, foundations, governments, and individuals who share our vision to partner with us. Together, we can create transformative change in rural communities worldwide.
+                    </p>
+                    <ul class="sponsor-benefits">
+                        <li><i class="fas fa-star"></i> Direct impact measurement and reporting</li>
+                        <li><i class="fas fa-star"></i> Customized partnership models</li>
+                        <li><i class="fas fa-star"></i> Transparent financial management</li>
+                        <li><i class="fas fa-star"></i> Brand visibility and recognition</li>
+                        <li><i class="fas fa-star"></i> Regular impact updates and engagement</li>
+                        <li><i class="fas fa-star"></i> Long-term collaborative relationship building</li>
+                    </ul>
+                </div>
+
+                <div class="sponsor-cta">
+                    <h3>Partnership Tiers</h3>
+                    <div class="partnership-options">
+                        <div class="partnership-tier">
+                            <h4>Strategic Partner</h4>
+                            <p class="tier-desc">Long-term collaborative relationships with shared vision and resources</p>
+                            <a href="#contact" class="btn btn-tertiary">Learn More</a>
+                        </div>
+                        <div class="partnership-tier">
+                            <h4>Program Sponsor</h4>
+                            <p class="tier-desc">Fund specific initiatives, programs, and projects</p>
+                            <a href="#contact" class="btn btn-tertiary">Learn More</a>
+                        </div>
+                        <div class="partnership-tier">
+                            <h4>Individual Supporter</h4>
+                            <p class="tier-desc">Monthly or one-time donations to support our mission</p>
+                            <a href="#contact" class="btn btn-tertiary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you. Connect with us today.</p>
+
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Area of Interest</option>
+                                <option value="education">Education & Capacity Development</option>
+                                <option value="agriculture">Agricultural Innovation & Food Security</option>
+                                <option value="health">Health & Wellness Initiatives</option>
+                                <option value="infrastructure">Infrastructure & Sustainability</option>
+                                <option value="economic">Economic Development & Livelihoods</option>
+                                <option value="governance">Community Governance & Empowerment</option>
+                                <option value="partnership">Partnership Opportunities</option>
+                                <option value="volunteer">Volunteer Opportunities</option>
+                                <option value="donation">Make a Donation</option>
+                                <option value="inquiry">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Location</h4>
+                        <p>54 Didi Drive, Allentown Freetown, Sierra Leone</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:sierraworldofexperience@gmail.com">sierraworldofexperience@gmail.com</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Phone</h4>
+                        <p><a href="tel:+232750809320">+232 75080932</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>SWE</h4>
+                    <p class="footer-description">
+                        Sierra World of Experience is dedicated to transforming rural communities through sustainable development and empowerment programs. Motto: "Enhanced Hope Beyond Limits."
+                    </p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/sierra-world-of-experience-a19571234?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com/@sierraworldofexperience5521?si=55bX_YTnCxWtMYXZ" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#vision">Vision & Mission</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="#sponsor">Partnerships</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h5>Programs</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Education & Capacity</a></li>
+                        <li><a href="#">Agricultural Innovation</a></li>
+                        <li><a href="#">Health & Wellness</a></li>
+                        <li><a href="#">Infrastructure</a></li>
+                        <li><a href="#">Economic Development</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe to receive updates about our programs and impact.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sierra World of Experience (SWE). All rights reserved. | Registered NGO | Registration #: SL240221SIERR10325</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+

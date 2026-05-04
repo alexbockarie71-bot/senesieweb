@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates | SWE - Sierra World of Experience</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <img src="assets/LOGO.jpeg" alt="SWE Logo" class="logo">
+                <span class="org-name">SWE</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#about">ABOUT US</a></li>
+                <li><a href="index.html#mission-vision">MISSION & VISION</a></li>
+                <li><a href="index.html#approach">OUR APPROACH</a></li>
+                <li><a href="index.html#values">VALUES</a></li>
+                <li><a href="index.html#programs">PROGRAMS</a></li>
+                <li><a href="index.html#impact">OUR IMPACT</a></li>
+                <li><a href="news.html">NEWS</a></li>
+                <li><a href="index.html#partnerships">PARTNERSHIPS</a></li>
+                <li><a href="index.html#contact">CONTACT</a></li>
+                <li><a href="index.html#contact" class="cta-btn">GET IN TOUCH</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- News Hero Section -->
+    <section class="news-hero">
+        <div class="container">
+            <div class="news-hero-content">
+                <h1 class="news-hero-title">News & Updates</h1>
+                <p class="news-hero-subtitle">Stay informed about our latest initiatives, impact stories, and community developments</p>
+            </div>
+        </div>
+        <!-- Admin Login Button - Hidden by default, shown after double-click logo -->
+        <div class="admin-login-container" style="display: none;">
+            <button class="btn btn-admin-login" id="adminLoginBtn" style="display: none;">
+                <i class="fas fa-user-shield"></i> Admin Login
+            </button>
+        </div>
+    </section>
+
+    <!-- Admin Login Modal -->
+    <div class="modal" id="adminLoginModal">
+        <div class="modal-content admin-login-modal">
+            <div class="modal-header">
+                <h2><i class="fas fa-user-shield"></i> Admin Login</h2>
+                <button class="modal-close" id="closeAdminLogin">&times;</button>
+            </div>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label for="adminPassword"><i class="fas fa-key"></i> Admin Password *</label>
+                    <input type="password" id="adminPassword" placeholder="Enter password" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelAdminLogin">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Post Modal -->
+    <div class="modal" id="editPostModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>
+                    <i class="fas fa-edit"></i> Edit Post
+                </h2>
+                <button class="modal-close" id="closeEditModal">&times;</button>
+            </div>
+            <form class="edit-post-form" id="editPostForm">
+                <div class="form-group">
+                    <label for="editPostTitle">
+                        <i class="fas fa-heading"></i> Post Title *
+                    </label>
+                    <input type="text" id="editPostTitle" name="editPostTitle" placeholder="Enter an engaging post title" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="editPostCategory">
+                            <i class="fas fa-tag"></i> Category *
+                        </label>
+                        <select id="editPostCategory" name="editPostCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="Impact Story">Impact Story</option>
+                            <option value="Program Update">Program Update</option>
+                            <option value="Partnership">Partnership</option>
+                            <option value="Event">Event</option>
+                            <option value="Success Story">Success Story</option>
+                            <option value="Community News">Community News</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editPostAuthor">
+                            <i class="fas fa-user"></i> Author Name *
+                        </label>
+                        <input type="text" id="editPostAuthor" name="editPostAuthor" placeholder="Your name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="editPostExcerpt">
+                        <i class="fas fa-align-left"></i> Excerpt *
+                    </label>
+                    <textarea id="editPostExcerpt" name="editPostExcerpt" placeholder="Brief summary (1-2 sentences) - this appears in the news grid" rows="3" required></textarea>
+                    <small class="form-hint">This is what readers will see first in the news grid</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="editPostContent">
+                        <i class="fas fa-file-alt"></i> Full Content *
+                    </label>
+                    <textarea id="editPostContent" name="editPostContent" placeholder="Write your full story, details, and updates here..." rows="8" required></textarea>
+                    <small class="form-hint">Share your complete story with readers</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="editPostImage">
+                        <i class="fas fa-image"></i> Post Image (Optional - Leave blank to keep current image)
+                    </label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="editPostImage" name="editPostImage" accept="image/*">
+                        <label for="editPostImage" class="file-upload-label">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span>Click to upload or drag image here</span>
+                            <small>JPG, PNG, GIF up to 5MB</small>
+                        </label>
+                        <div class="image-preview" id="editImagePreview"></div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelEditBtn">
+                        <i class="fas fa-times"></i> Cancel
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+        <div class="container">
+            <div class="news-header">
+                <div class="news-title-wrapper">
+                    <h2 class="section-title">Latest News & Stories</h2>
+                    <p class="section-subtitle">Real transformations happening in our communities</p>
+                </div>
+                <div class="admin-controls" id="adminControls" style="display: none;">
+                    <button class="btn btn-primary add-post-btn" id="addPostBtn">
+                        <i class="fas fa-plus"></i> Add New Post
+                    </button>
+                    <button class="btn btn-secondary admin-logout-btn" id="adminLogoutBtn">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </button>
+                </div>
+            </div>
+
+            <div class="news-grid" id="newsGrid">
+                <!-- Demo Post - Delete to add your first post -->
+                <article class="news-card demo-post" data-post-id="demo">
+                    <div class="news-image" style="background-image: url('assets/Empowering Women Farmers.jpeg');"></div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">
+                                <i class="fas fa-calendar"></i> May 2, 2026
+                            </span>
+                            <span class="news-category">Demo Post</span>
+                        </div>
+                        <h3 class="news-title">Click "+ Add New Post" to Create Your First News Story</h3>
+                        <p class="news-excerpt">Start sharing your organization's latest updates, impact stories, and community developments. Upload images directly from your computer!</p>
+                        <div class="news-card-actions">
+                            <a href="#" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                            <button class="btn-edit" data-post-id="demo" title="Edit this post">
+                                <i class="fas fa-edit"></i> Edit
+                            </button>
+                            <button class="btn-delete" data-post-id="demo" title="Delete this post">
+                                <i class="fas fa-trash-alt"></i> Delete
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="btn btn-secondary load-more-btn">Load More Stories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Post Modal -->
+    <div class="modal" id="addPostModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>
+                    <i class="fas fa-pen-fancy"></i> Create New Post
+                </h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <form class="add-post-form" id="addPostForm">
+                <div class="form-group">
+                    <label for="postTitle">
+                        <i class="fas fa-heading"></i> Post Title *
+                    </label>
+                    <input type="text" id="postTitle" name="postTitle" placeholder="Enter an engaging post title" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="postCategory">
+                            <i class="fas fa-tag"></i> Category *
+                        </label>
+                        <select id="postCategory" name="postCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="Impact Story">Impact Story</option>
+                            <option value="Program Update">Program Update</option>
+                            <option value="Partnership">Partnership</option>
+                            <option value="Event">Event</option>
+                            <option value="Success Story">Success Story</option>
+                            <option value="Community News">Community News</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="postAuthor">
+                            <i class="fas fa-user"></i> Author Name *
+                        </label>
+                        <input type="text" id="postAuthor" name="postAuthor" placeholder="Your name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="postExcerpt">
+                        <i class="fas fa-align-left"></i> Excerpt *
+                    </label>
+                    <textarea id="postExcerpt" name="postExcerpt" placeholder="Brief summary (1-2 sentences) - this appears in the news grid" rows="3" required></textarea>
+                    <small class="form-hint">This is what readers will see first in the news grid</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="postContent">
+                        <i class="fas fa-file-alt"></i> Full Content *
+                    </label>
+                    <textarea id="postContent" name="postContent" placeholder="Write your full story, details, and updates here..." rows="8" required></textarea>
+                    <small class="form-hint">Share your complete story with readers</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="postImage">
+                        <i class="fas fa-image"></i> Post Image *
+                    </label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="postImage" name="postImage" accept="image/*" required>
+                        <label for="postImage" class="file-upload-label">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <span>Click to upload or drag image here</span>
+                            <small>JPG, PNG, GIF up to 5MB</small>
+                        </label>
+                        <div class="image-preview" id="imagePreview"></div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">
+                        <i class="fas fa-times"></i> Cancel
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Publish Post
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Newsletter Subscription Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Updated</h2>
+                    <p>Subscribe to our newsletter to receive the latest news, updates, and stories from our programs</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>SWE</h4>
+                    <p class="footer-description">
+                        Sierra World of Experience is dedicated to transforming rural communities through sustainable development and empowerment programs. Motto: "Enhanced Hope Beyond Limits."
+                    </p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/sierra-world-of-experience-a19571234?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com/@sierraworldofexperience5521?si=55bX_YTnCxWtMYXZ" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#vision">Vision & Mission</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="index.html#sponsor">Partnerships</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h5>Programs</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html#about">Education & Capacity</a></li>
+                        <li><a href="index.html#about">Agricultural Innovation</a></li>
+                        <li><a href="index.html#about">Health & Wellness</a></li>
+                        <li><a href="index.html#about">Infrastructure</a></li>
+                        <li><a href="index.html#about">Economic Development</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h5>Contact Info</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 54 Didi Drive, Allentown Freetown, Sierra Leone</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:sierraworldofexperience@gmail.com">sierraworldofexperience@gmail.com</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+232750809320">+232 75080932</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sierra World of Experience (SWE). All rights reserved. | Registered NGO | Registration #: SL240221SIERR10325</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/news.js"></script>
+</body>
+</html>
+
+
